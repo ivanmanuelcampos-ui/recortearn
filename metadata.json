@@ -1,0 +1,6 @@
+{
+  "name": "Simulador Financiero",
+  "description": "Simulador de flujo de caja para gestionar recortes de nómina y gastos fijos con proyecciones a 6 meses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
